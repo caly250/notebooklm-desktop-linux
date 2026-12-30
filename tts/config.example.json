@@ -1,0 +1,14 @@
+{
+  "engine": "soyo_ort_cpu",
+  "model_dir": "model",
+  "speaker": "soyo_zh",
+  "device": "cpu",
+  "num_threads": 4,
+  "length_scale": 0.95,
+  "noise_scale": 0.3,
+  "clarity_db": 3.5,
+  "use_bert": true,
+  "output_sr": 48000,
+  "port": 18765,
+  "debug_port": 18766
+}

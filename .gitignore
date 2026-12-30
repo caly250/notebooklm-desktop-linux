@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.log
+*.wav
+*.zip
+*.tar.gz
+
+# Local TTS runtime, models, and personal config
+tts/venv/
+tts/.venv/
+tts/model/
+tts/config.json
+
+# Personal browser profile / cache / icons
+profile/
+*.svg
+*.png
+*.ico
